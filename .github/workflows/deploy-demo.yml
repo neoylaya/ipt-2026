@@ -4,7 +4,7 @@ name: Deploy demo to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths: ['frontend/**', '.github/workflows/deploy-demo.yml']
   workflow_dispatch:
 

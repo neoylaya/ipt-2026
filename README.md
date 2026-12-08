@@ -9,7 +9,7 @@ A full-stack web application built with **Angular** (frontend) and **Node.js/Typ
 
 The demo runs the Angular frontend with its built-in fake backend, so no server is needed and all data stays in your browser. The first account you register becomes an **Admin**; register a second one to see the regular **User** view. Verification and reset "emails" appear on screen.
 
-It is rebuilt automatically by `.github/workflows/deploy-demo.yml` on every push to `main` that touches `frontend/`.
+It is rebuilt automatically by `.github/workflows/deploy-demo.yml` on every push to `master` that touches `frontend/`.
 
 ---
 
