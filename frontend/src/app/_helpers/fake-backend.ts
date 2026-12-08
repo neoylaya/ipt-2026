@@ -112,7 +112,7 @@ export class FakeBackendInterceptor implements HttpInterceptor {
                     alertService.info(
                         `<h4>Email Already Registered</h4>
                         <p>Your email ${account.email} is already registered.</p>
-                        <p>If you don't know your password please visit the <a href="${location.origin}/account/forgot-password">forgot password</a> page.</p>
+                        <p>If you don't know your password please visit the <a href="${document.baseURI}account/forgot-password">forgot password</a> page.</p>
                         <div><strong>NOTE:</strong> The fake backend displayed this "email" so you can test without an api. A real backend would send a real email.</div>`,
                         { autoClose: false }
                     );
@@ -141,7 +141,7 @@ export class FakeBackendInterceptor implements HttpInterceptor {
 
             // display verification email in alert
             setTimeout(() => {
-                const verifyUrl = `${location.origin}/account/verify-email?token=${account.verificationToken}`;
+                const verifyUrl = `${document.baseURI}account/verify-email?token=${account.verificationToken}`;
                 alertService.info(
                     `<h4>Verification Email</h4>
                     <p>Thanks for registering!</p>
@@ -181,7 +181,7 @@ export class FakeBackendInterceptor implements HttpInterceptor {
 
             // display password reset email in alert
             setTimeout(() => {
-                const resetUrl = `${location.origin}/account/reset-password?token=${account.resetToken}`;
+                const resetUrl = `${document.baseURI}account/reset-password?token=${account.resetToken}`;
                 alertService.info(`
                     <h4>Reset Password Email</h4>
                     <p>Please click the below link to reset your password, the link will be valid for 1 day:</p>
